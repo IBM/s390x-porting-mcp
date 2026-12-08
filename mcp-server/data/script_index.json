@@ -581,12 +581,10 @@
           "Ubuntu-24.04",
           "rhel-10.",
           "rhel-10.0",
-          "rhel-10.1",
           "rhel-10.2",
           "rhel-8",
           "rhel-8.10",
           "rhel-9.6",
-          "rhel-9.7",
           "rhel-9.8",
           "sles-15.7",
           "sles-16.0",
@@ -879,7 +877,6 @@
           "rhel-8.",
           "rhel-8.10",
           "rhel-9.6",
-          "rhel-9.7",
           "rhel-9.8",
           "sles-15.7",
           "sles-16.0",
@@ -7221,6 +7218,27 @@
           "ubuntu-22.04",
           "ubuntu-24.04"
         ]
+      },
+      "1.40.2": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/Envoy/1.40.2/build_envoy.sh",
+            "filename": "build_envoy.sh"
+          }
+        ],
+        "distros": [
+          "SLES 16",
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
       }
     }
   },
@@ -12225,6 +12243,27 @@
           "ubuntu-22.04",
           "ubuntu-24.04"
         ]
+      },
+      "3.4.9": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/HAProxy/3.4.9/build_haproxy.sh",
+            "filename": "build_haproxy.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.",
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
       }
     }
   },
@@ -13409,6 +13448,26 @@
         "scripts": [
           {
             "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/InfluxDB/3.12.2/build_influxdb.sh",
+            "filename": "build_influxdb.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.",
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
+      },
+      "3.12.3": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/InfluxDB/3.12.3/build_influxdb.sh",
             "filename": "build_influxdb.sh"
           }
         ],
@@ -27734,6 +27793,25 @@
           "ubuntu-24.04"
         ]
       },
+      "26.11.0": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/SonarQube/26.11.0/build_sonarqube.sh",
+            "filename": "build_sonarqube.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
+      },
       "26.2.0": {
         "scripts": [
           {
@@ -29486,13 +29564,20 @@
           }
         ],
         "distros": [
+          "RHEL 9.8",
+          "RHEL.",
+          "SLES 15",
+          "SLES 16",
           "rhel-10.0",
+          "rhel-10.2",
           "rhel-8.10",
           "rhel-9.6",
-          "rhel-9.7",
+          "rhel-9.8",
           "sles-15.7",
+          "sles-16.0",
           "ubuntu-22.04",
-          "ubuntu-24.04"
+          "ubuntu-24.04",
+          "ubuntu."
         ]
       }
     }
@@ -31774,6 +31859,25 @@
           "rhel-8.10",
           "rhel-9.6",
           "rhel-9.7",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
+      },
+      "0.61.1": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/cAdvisor/0.61.1/build_cadvisor.sh",
+            "filename": "build_cadvisor.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
           "rhel-9.8",
           "sles-15.7",
           "sles-16.0",
