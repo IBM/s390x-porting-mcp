@@ -2209,6 +2209,19 @@
           "ubuntu-24",
           "ubuntu-24.04"
         ]
+      },
+      "9.3.3": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/Bazel/9.3.3/build_bazel.sh",
+            "filename": "build_bazel.sh"
+          }
+        ],
+        "distros": [
+          "ubuntu-22.04",
+          "ubuntu-24",
+          "ubuntu-24.04"
+        ]
       }
     }
   },
@@ -6131,6 +6144,27 @@
           "ubuntu-18.04",
           "ubuntu-20.04",
           "ubuntu-22.04"
+        ]
+      },
+      "3.1.0": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/CruiseControl/3.1.0/build_cruise_control.sh",
+            "filename": "build_cruise_control.sh"
+          }
+        ],
+        "distros": [
+          "RHEL 10.0",
+          "Ubuntu 25.04",
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
         ]
       }
     }
@@ -14837,6 +14871,23 @@
           "ubuntu-22.04",
           "ubuntu-24.04"
         ]
+      },
+      "3.9.5": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/Kong/3.9.5/build_kong.sh",
+            "filename": "build_kong.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
       }
     }
   },
@@ -20358,6 +20409,25 @@
         "scripts": [
           {
             "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/OpenResty/1.31.8.1/build_openresty.sh",
+            "filename": "build_openresty.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
+      },
+      "1.31.9.1": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/OpenResty/1.31.9.1/build_openresty.sh",
             "filename": "build_openresty.sh"
           }
         ],
