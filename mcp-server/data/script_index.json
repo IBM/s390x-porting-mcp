@@ -319,6 +319,23 @@
           "ubuntu-22.04",
           "ubuntu-24.04"
         ]
+      },
+      "60.2.0": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/ApacheArrowRS/60.2.0/build_arrow_rs.sh",
+            "filename": "build_arrow_rs.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.",
+          "rhel-8.",
+          "rhel-9.",
+          "sles-15.",
+          "sles-16.",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
       }
     }
   },
@@ -1429,6 +1446,27 @@
           "ubuntu-22.04",
           "ubuntu-24.04"
         ]
+      },
+      "2.4.72": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/ApacheHttpServer/2.4.72/build_apachehttpserver.sh",
+            "filename": "build_apachehttpserver.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles 15.7",
+          "sles 16.0",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
       }
     }
   },
@@ -1438,12 +1476,12 @@
       "2.8.0": {
         "scripts": [
           {
-            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/ApacheKafka/2.8.0/build_kafka_AdoptiumTemurin.sh",
-            "filename": "build_kafka_AdoptiumTemurin.sh"
-          },
-          {
             "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/ApacheKafka/2.8.0/build_kafka_IBMSemeru.sh",
             "filename": "build_kafka_IBMSemeru.sh"
+          },
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/ApacheKafka/2.8.0/build_kafka_AdoptiumTemurin.sh",
+            "filename": "build_kafka_AdoptiumTemurin.sh"
           }
         ],
         "distros": [
@@ -1463,12 +1501,12 @@
       "3.0.0": {
         "scripts": [
           {
-            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/ApacheKafka/3.0.0/build_kafka_AdoptiumTemurin.sh",
-            "filename": "build_kafka_AdoptiumTemurin.sh"
-          },
-          {
             "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/ApacheKafka/3.0.0/build_kafka_IBMSemeru.sh",
             "filename": "build_kafka_IBMSemeru.sh"
+          },
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/ApacheKafka/3.0.0/build_kafka_AdoptiumTemurin.sh",
+            "filename": "build_kafka_AdoptiumTemurin.sh"
           }
         ],
         "distros": [
@@ -1488,12 +1526,12 @@
       "3.1.0": {
         "scripts": [
           {
-            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/ApacheKafka/3.1.0/build_kafka_AdoptiumTemurin.sh",
-            "filename": "build_kafka_AdoptiumTemurin.sh"
-          },
-          {
             "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/ApacheKafka/3.1.0/build_kafka_IBMSemeru.sh",
             "filename": "build_kafka_IBMSemeru.sh"
+          },
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/ApacheKafka/3.1.0/build_kafka_AdoptiumTemurin.sh",
+            "filename": "build_kafka_AdoptiumTemurin.sh"
           }
         ],
         "distros": [
@@ -1773,6 +1811,26 @@
           }
         ],
         "distros": [
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
+      },
+      "4.3.0": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/ApacheSpark/4.3.0/build_spark.sh",
+            "filename": "build_spark.sh"
+          }
+        ],
+        "distros": [
+          "RHEL 9.",
+          "SLES 15",
           "rhel-10.0",
           "rhel-10.2",
           "rhel-9.6",
@@ -2214,6 +2272,19 @@
         "scripts": [
           {
             "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/Bazel/9.3.3/build_bazel.sh",
+            "filename": "build_bazel.sh"
+          }
+        ],
+        "distros": [
+          "ubuntu-22.04",
+          "ubuntu-24",
+          "ubuntu-24.04"
+        ]
+      },
+      "9.4.0": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/Bazel/9.4.0/build_bazel.sh",
             "filename": "build_bazel.sh"
           }
         ],
@@ -3157,6 +3228,24 @@
         "scripts": [
           {
             "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/Beats/9.5.7/build_beats.sh",
+            "filename": "build_beats.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
+      },
+      "9.6.0": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/Beats/9.6.0/build_beats.sh",
             "filename": "build_beats.sh"
           }
         ],
@@ -5281,6 +5370,25 @@
           "ubuntu-22.04",
           "ubuntu-24.04"
         ]
+      },
+      "2.1.1": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/Consul/2.1.1/build_consul.sh",
+            "filename": "build_consul.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
       }
     }
   },
@@ -5517,6 +5625,25 @@
         "scripts": [
           {
             "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/CouchDB/3.5.3/build_couchdb.sh",
+            "filename": "build_couchdb.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.",
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.",
+          "rhel-9.6",
+          "rhel-9.8",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
+      },
+      "3.5.4": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/CouchDB/3.5.4/build_couchdb.sh",
             "filename": "build_couchdb.sh"
           }
         ],
@@ -7117,6 +7244,26 @@
           "ubuntu-22.04",
           "ubuntu-24.04"
         ]
+      },
+      "9.5.7": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/Elasticsearch/9.5.7/build_elasticsearch.sh",
+            "filename": "build_elasticsearch.sh"
+          }
+        ],
+        "distros": [
+          "SLES.",
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
       }
     }
   },
@@ -8453,6 +8600,48 @@
         "scripts": [
           {
             "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/Erlang/29.1.3/build_erlang.sh",
+            "filename": "build_erlang.sh"
+          }
+        ],
+        "distros": [
+          "rhel 10.",
+          "rhel 8.10",
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
+      },
+      "29.2": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/Erlang/29.2/build_erlang.sh",
+            "filename": "build_erlang.sh"
+          }
+        ],
+        "distros": [
+          "rhel 10.",
+          "rhel 8.10",
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
+      },
+      "29.2.1": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/Erlang/29.2.1/build_erlang.sh",
             "filename": "build_erlang.sh"
           }
         ],
@@ -12282,6 +12471,69 @@
         "scripts": [
           {
             "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/HAProxy/3.4.9/build_haproxy.sh",
+            "filename": "build_haproxy.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.",
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
+      },
+      "3.5.0": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/HAProxy/3.5.0/build_haproxy.sh",
+            "filename": "build_haproxy.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.",
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
+      },
+      "3.5.1": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/HAProxy/3.5.1/build_haproxy.sh",
+            "filename": "build_haproxy.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.",
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
+      },
+      "3.5.2": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/HAProxy/3.5.2/build_haproxy.sh",
             "filename": "build_haproxy.sh"
           }
         ],
@@ -16218,6 +16470,25 @@
           "ubuntu-22.04",
           "ubuntu-24.04"
         ]
+      },
+      "9.6.0": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/Logstash/9.6.0/build_logstash.sh",
+            "filename": "build_logstash.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
       }
     }
   },
@@ -17051,6 +17322,25 @@
         "scripts": [
           {
             "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/MariaDB-Connector-ODBC/3.2.10/build_mariadb_connector_odbc.sh",
+            "filename": "build_mariadb_connector_odbc.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles15",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
+      },
+      "3.2.11": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/MariaDB-Connector-ODBC/3.2.11/build_mariadb_connector_odbc.sh",
             "filename": "build_mariadb_connector_odbc.sh"
           }
         ],
@@ -18949,6 +19239,27 @@
           "ubuntu-24.04"
         ]
       },
+      "1.30.9": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/NGINX/1.30.9/build_nginx.sh",
+            "filename": "build_nginx.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.",
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
+      },
       "1.31.3": {
         "scripts": [
           {
@@ -19894,6 +20205,44 @@
         "scripts": [
           {
             "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/OPA/1.22.4/build_opa.sh",
+            "filename": "build_opa.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
+      },
+      "1.23.2": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/OPA/1.23.2/build_opa.sh",
+            "filename": "build_opa.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
+      },
+      "1.23.3": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/OPA/1.23.3/build_opa.sh",
             "filename": "build_opa.sh"
           }
         ],
@@ -21492,6 +21841,27 @@
           "ubuntu-22.04",
           "ubuntu-24.04"
         ]
+      },
+      "8.6.1": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/PHP/8.6.1/build_php.sh",
+            "filename": "build_php.sh"
+          }
+        ],
+        "distros": [
+          "RHEL 8.10",
+          "rhel-10.",
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
       }
     }
   },
@@ -22787,6 +23157,25 @@
           "ubuntu-22.04",
           "ubuntu-24.04"
         ]
+      },
+      "19.0": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/PostgreSQL/19.0/build_postgresql.sh",
+            "filename": "build_postgresql.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
       }
     }
   },
@@ -23828,6 +24217,25 @@
           "ubuntu-24.04"
         ]
       },
+      "3.14.11": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/Python3/3.14.11/build_python3.sh",
+            "filename": "build_python3.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
+      },
       "3.14.2": {
         "scripts": [
           {
@@ -23953,6 +24361,25 @@
         "scripts": [
           {
             "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/Python3/3.15.2/build_python3.sh",
+            "filename": "build_python3.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
+      },
+      "3.15.3": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/Python3/3.15.3/build_python3.sh",
             "filename": "build_python3.sh"
           }
         ],
@@ -25922,6 +26349,26 @@
           "ubuntu-22.04",
           "ubuntu-24.04"
         ]
+      },
+      "4.4.2": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/RabbitMQ/4.4.2/build_rabbitmq.sh",
+            "filename": "build_rabbitmq.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.",
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
       }
     }
   },
@@ -26968,6 +27415,25 @@
           "ubuntu-22.04",
           "ubuntu-24.04"
         ]
+      },
+      "4.1.0": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/Ruby/4.1.0/build_ruby.sh",
+            "filename": "build_ruby.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
       }
     }
   },
@@ -27130,6 +27596,27 @@
         "distros": [
           "RHEL 10",
           "RHEL 8",
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
+      },
+      "3008.6": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/SaltStack/3008.6/build_salt.sh",
+            "filename": "build_salt.sh"
+          }
+        ],
+        "distros": [
+          "RHEL 8",
+          "RHEL 9",
           "rhel-10.0",
           "rhel-10.2",
           "rhel-8.10",
@@ -27867,6 +28354,25 @@
         "scripts": [
           {
             "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/SonarQube/26.11.0/build_sonarqube.sh",
+            "filename": "build_sonarqube.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
+      },
+      "26.12.0": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/SonarQube/26.12.0/build_sonarqube.sh",
             "filename": "build_sonarqube.sh"
           }
         ],
@@ -29111,6 +29617,48 @@
           "ubuntu-24.04"
         ]
       },
+      "1.16.1": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/Spire/1.16.1/build_spire.sh",
+            "filename": "build_spire.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10",
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
+      },
+      "1.17.0": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/Spire/1.17.0/build_spire.sh",
+            "filename": "build_spire.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10",
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
+      },
       "1.8.5": {
         "scripts": [
           {
@@ -30327,6 +30875,25 @@
           "ubuntu-24.04"
         ]
       },
+      "1.3.14": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/XMLSec/1.3.14/build_xmlsec.sh",
+            "filename": "build_xmlsec.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
+      },
       "1.3.2": {
         "scripts": [
           {
@@ -31476,6 +32043,32 @@
           "rhel-10",
           "rhel-9"
         ]
+      },
+      "8.0.1": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/Zabbix/8.0.1/build_zabbixagent.sh",
+            "filename": "build_zabbixagent.sh"
+          },
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/Zabbix/8.0.1/build_zabbixserver.sh",
+            "filename": "build_zabbixserver.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04",
+          "SLES 15",
+          "rhel-10",
+          "rhel-9"
+        ]
       }
     }
   },
@@ -31954,6 +32547,25 @@
           "ubuntu-22.04",
           "ubuntu-24.04"
         ]
+      },
+      "0.62.0": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/cAdvisor/0.62.0/build_cadvisor.sh",
+            "filename": "build_cadvisor.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
       }
     }
   },
@@ -32126,11 +32738,9 @@
         ],
         "distros": [
           "rhel-10.0",
-          "rhel-10.1",
           "rhel-10.2",
           "rhel-8.10",
           "rhel-9.6",
-          "rhel-9.7",
           "rhel-9.8",
           "sles-15.7",
           "sles-16.0",
@@ -33582,6 +34192,27 @@
           "ubuntu-22.04",
           "ubuntu-24.04"
         ]
+      },
+      "2.0.87": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/netty-tcnative/2.0.87/build_netty.sh",
+            "filename": "build_netty.sh"
+          }
+        ],
+        "distros": [
+          "rhel-10",
+          "rhel-10.0",
+          "rhel-10.2",
+          "rhel-8.10",
+          "rhel-9",
+          "rhel-9.6",
+          "rhel-9.8",
+          "sles-15.7",
+          "sles-16.0",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
       }
     }
   },
@@ -33807,6 +34438,22 @@
           }
         ],
         "distros": [
+          "rhel-8.10",
+          "rhel-9.6",
+          "rhel-9.8",
+          "ubuntu-22.04",
+          "ubuntu-24.04"
+        ]
+      },
+      "1.0.0": {
+        "scripts": [
+          {
+            "script_url": "https://github.com/linux-on-ibm-z/scripts/blob/master/pgvector/1.0.0/build_pgvector.sh",
+            "filename": "build_pgvector.sh"
+          }
+        ],
+        "distros": [
+          "RHEL 9.8",
           "rhel-8.10",
           "rhel-9.6",
           "rhel-9.8",
